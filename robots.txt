@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mehmetaligokvelioglu-jpg.github.io/onderer-insaat/sitemap.xml
